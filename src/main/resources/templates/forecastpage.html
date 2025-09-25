@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Optimal Weather Forecast for Liljeholmen</title>
+</head>
+<body>
+<h1>Optimal Weather Forecast for Liljeholmen</h1>
+<p>
+    From: <strong th:text="${forecast.origin}"></strong>
+    at <span th:text="${#temporals.format(forecast.timestamp, 'yyyy-MM-dd HH:mm')}"></span>
+</p>
+<ul>
+    <li>Temperature: <span th:text="${forecast.temp}"></span> °C</li>
+    <li>Relative Humidity: <span th:text="${forecast.humidity}"></span>%</li>
+</ul>
+</body>
+</html>
